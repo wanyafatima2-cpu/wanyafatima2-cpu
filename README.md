@@ -8,9 +8,6 @@
   <a href="https://github.com/WanyaFatima">
     <img src="https://komarev.com/ghpvc/?username=WanyaFatima&style=flat&label=Profile+Views" alt="profile views"/>
   </a>
-  <a href="https://github.com/WanyaFatima?tab=followers">
-    <img src="https://img.shields.io/github/followers/WanyaFatima?label=Followers&style=flat" alt="followers"/>
-  </a>
   <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-success" alt="open to work"/>
 </p>
 
